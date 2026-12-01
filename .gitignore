@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Local databases and vector storage
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents and private data
+data/*
+!data/.gitkeep
+*.pdf
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
